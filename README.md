@@ -2,13 +2,15 @@
 
 Sitio web personal con mi información laboral y académica.
 
-> 🌐 **Demo:** 【completar URL de GitHub Pages, ej. https://emiliocbustos-beep.github.io/MiCurriculum/】
+> 🌐 **Sitio:** https://emiliocbustos-beep.github.io/MiCurriculum/ *(activar GitHub Pages para que funcione)*
 
 > 📄 **Currículum en PDF:** [Curriculum Emilio.pdf](./Curriculum%20Emilio.pdf)
 
 ## 📌 Descripción
 
-Página web de currículum vitae de 【completar tu nombre completo】, 【completar puesto o perfil profesional, ej. Analista de Datos / Desarrollador】.
+Página web de currículum vitae de **Carlos Emilio Bustos**, Perito Comercial con más de 20 años
+de experiencia en ventas, atención al público, administración y gestión de equipos en Catamarca,
+Argentina.
 
 Objetivos del proyecto:
 
@@ -20,12 +22,11 @@ Objetivos del proyecto:
 
 ```
 MiCurriculum/
-├── index.html      # Página principal del currículum 【crear】
+├── index.html              # Página principal del currículum
 ├── css/
-│   └── styles.css  # Estilos 【crear】
-├── assets/         # Imágenes, foto de perfil, íconos 【crear】
-├── Curriculum Emilio.pdf  # Currículum en formato PDF
-└── README.md       # Este archivo
+│   └── styles.css          # Estilos (diseño responsive e impresión)
+├── Curriculum Emilio.pdf   # Currículum en formato PDF
+└── README.md               # Este archivo
 ```
 
 ## 🚀 Cómo verlo en local
@@ -51,46 +52,63 @@ MiCurriculum/
 1. Subir los cambios a la rama `main`.
 2. En GitHub: **Settings → Pages**.
 3. En *Source* elegir **Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-4. Guardar y esperar unos minutos; la URL queda en 【completar URL de GitHub Pages】.
+4. Guardar y esperar unos minutos; la URL queda
+   `https://emiliocbustos-beep.github.io/MiCurriculum/`.
 
 ## 👤 Sobre mí
 
-- **Nombre:** 【completar】
-- **Ubicación:** 【completar ciudad, país】
-- **Perfil:** 【completar 2 o 3 líneas con tu perfil profesional】
+- **Nombre:** Carlos Emilio Bustos
+- **Ubicación:** Catamarca, Argentina
+- **Perfil:** Perito Comercial con experiencia en ventas, atención al público, administración,
+  control de stock, análisis de crédito, trámites bancarios y gestión de equipos. Responsable,
+  honesto y orientado a resultados.
 
 ## 💼 Experiencia laboral
 
-### 【Puesto】 — 【Empresa】
-*【Mes/Año inicio】 – 【Mes/Año fin o "Actualidad"】**
-
-- 【Logro o responsabilidad principal, con métrica si es posible】
-- 【Logro o responsabilidad】
-- 【Logro o responsabilidad】
-
-### 【Puesto】 — 【Empresa】
-*【Mes/Año inicio】 – 【Mes/Año fin】**
-
-- 【Logro o responsabilidad】
-- 【Logro o responsabilidad】
+| Período | Empresa | Puesto |
+| --- | --- | --- |
+| Dic 2022 – Oct 2024 | TEXTILCOM (fábrica textil) | Operador de máquina de coser industrial · Logística y despacho · Encargado de avíos |
+| Desde jun 2020 | Infinity Casas | Gerente de la sucursal de Catamarca |
+| May 2019 – May 2020 | Cabañas Catamarca | Jefe de ventas |
+| Jul 2012 – Jul 2018 | Garbarino | Ventas, atención al público y análisis de crédito |
+| Oct 2005 – Jun 2012 | Centro del Norte S. A. (Renault) | Asesor de ventas convencionales |
+| 2000 – 2005 | Tiendas Castellanas | Encargado de caja y sector de crédito · Control de stock y trámites bancarios |
 
 ## 🎓 Formación
 
-- **【Título / Carrera】** — 【Institución】, 【Año】
-- **【Curso / Certificación】** — 【Institución / Plataforma】, 【Año】
+- **Perito Comercial** especializado en técnicas bancarias e impositivas — Esc. Anexo Banda de Varela (secundario completo).
+- **Nivel primario** — Esc. N.º 11 Dr. Mariano Moreno.
+
+### Cursos y capacitaciones
+
+- Operador de PC (paquete Office e Internet).
+- Curso de ventas (Tarjeta Naranja).
+- Atención al público (ADEC, Catamarca).
+- Taller de diseño y preparación de vidrieras.
+- Capacitación para cajeros y administración.
+- Capacitación y desarrollo gerencial (Garbarino).
+- Gestión de equipos y liderazgo (Garbarino).
+- Excel Intermedio (NODO Tecnológico Catamarca).
+- Inteligencia Artificial Generativa (NODO Tecnológico Catamarca, en curso).
 
 ## 🛠️ Habilidades
 
-- **Técnicas:** 【completar, ej. Python, SQL, Excel, Git】
-- **Herramientas:** 【completar】
-- **Idiomas:** 【completar, ej. Español (nativo), Inglés (B1)】
+- **Comercial:** ventas, negociación, atención al público, jefatura de ventas.
+- **Administración:** manejo de caja, control de stock, análisis de crédito, trámites bancarios.
+- **Gestión:** liderazgo de equipos, planificación de metas y objetivos.
+- **Herramientas:** Excel intermedio, paquete Office, Internet, IA generativa (en formación).
 
 ## 📫 Contacto
 
-- **Email:** 【completar】
-- **LinkedIn:** 【completar URL】
+- **Celular / WhatsApp:** 383 497 0870
+- **Ubicación:** Catamarca, Argentina
 - **GitHub:** https://github.com/emiliocbustos-beep
+
+## 🔒 Privacidad
+
+La página pública **no** muestra DNI, domicilio exacto ni teléfonos de referencias.
+Las referencias laborales se comparten a pedido.
 
 ## 📄 Licencia
 
-【completar tipo de licencia, ej. MIT, o "Uso personal — todos los derechos reservados"】
+Uso personal — todos los derechos reservados.

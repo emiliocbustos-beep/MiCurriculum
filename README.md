@@ -61,11 +61,15 @@ MiCurriculum/
 
 ## 👤 Sobre mí
 
-- **Nombre:** Carlos Emilio Bustos
-- **Ubicación:** Catamarca, Argentina
-- **Perfil:** Perito Comercial con experiencia en ventas, atención al público, administración,
-  control de stock, análisis de crédito, trámites bancarios y gestión de equipos. Responsable,
-  honesto y orientado a resultados.
+**Perito Comercial** con más de 20 años de experiencia en ventas, atención al público y administración
+en Catamarca, Argentina. Ocupé distintos roles —asesor y jefe de ventas, encargado de caja y del sector
+de crédito, encargado de avíos y logística, y actualmente gerente de sucursal—, lo que me dio una visión
+completa del negocio: desde el trato diario con el cliente hasta la coordinación de equipos, el control
+de stock y los trámites bancarios e impositivos.
+
+Me caracterizo por la responsabilidad, la honestidad y la orientación a resultados. Disfruto del trabajo
+en equipo, de fijar objetivos claros y de resolver problemas con criterio comercial. Sigo capacitándome
+en Inteligencia Artificial Generativa para sumar herramientas nuevas a mi trabajo.
 
 ## 💼 Experiencia laboral
 

@@ -63,7 +63,7 @@ MiCurriculum/
 
 **Perito Comercial** con más de 20 años de experiencia en ventas, atención al público y administración
 en Catamarca, Argentina. Ocupé distintos roles —asesor y jefe de ventas, encargado de caja y del sector
-de crédito, encargado de avíos y logística, y actualmente gerente de sucursal—, lo que me dio una visión
+de crédito, encargado de avíos y logística—, lo que me dio una visión
 completa del negocio: desde el trato diario con el cliente hasta la coordinación de equipos, el manejo
 de dinero y caja, el control de stock y los trámites bancarios e impositivos.
 

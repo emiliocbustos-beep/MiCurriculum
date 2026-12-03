@@ -76,6 +76,7 @@ en Inteligencia Artificial Generativa para sumar herramientas nuevas a mi trabaj
 | Período | Empresa | Puesto |
 | --- | --- | --- |
 | Dic 2022 – Oct 2024 | TEXTILCOM (fábrica textil) | Operador de máquina de coser industrial · Logística y despacho · Encargado de avíos |
+| Desde jun 2020 | Infinity Casas | Gerente de la sucursal de Catamarca |
 | May 2019 – May 2020 | Cabañas Catamarca | Jefe de ventas |
 | Jul 2012 – Jul 2018 | Garbarino | Ventas, atención al público y análisis de crédito |
 | Oct 2005 – Jun 2012 | Centro del Norte S. A. (Renault) | Asesor de ventas convencionales |

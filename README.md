@@ -6,6 +6,8 @@ Sitio web personal con mi información laboral y académica.
 
 > 📄 **Currículum en PDF:** [Curriculum Emilio.pdf](./Curriculum%20Emilio.pdf)
 
+> 🎓 **Certificado Excel Intermedio:** [certificados/certificado-excel-intermedio.pdf](./certificados/certificado-excel-intermedio.pdf)
+
 ## 📌 Descripción
 
 Página web de currículum vitae de **Carlos Emilio Bustos**, Perito Comercial con más de 20 años
@@ -25,6 +27,8 @@ MiCurriculum/
 ├── index.html              # Página principal del currículum
 ├── css/
 │   └── styles.css          # Estilos (diseño responsive e impresión)
+├── certificados/
+│   └── certificado-excel-intermedio.pdf  # Certificado del curso Excel Intermedio
 ├── Curriculum Emilio.pdf   # Currículum en formato PDF
 └── README.md               # Este archivo
 ```
@@ -88,8 +92,14 @@ MiCurriculum/
 - Capacitación para cajeros y administración.
 - Capacitación y desarrollo gerencial (Garbarino).
 - Gestión de equipos y liderazgo (Garbarino).
-- Excel Intermedio (NODO Tecnológico Catamarca).
+- Excel Intermedio (NODO Tecnológico Catamarca). 📄 [Certificado](./certificados/certificado-excel-intermedio.pdf)
 - Inteligencia Artificial Generativa (NODO Tecnológico Catamarca, en curso).
+
+### Certificados
+
+| Curso | Institución | Documento |
+| --- | --- | --- |
+| Excel Intermedio | NODO Tecnológico Catamarca | [certificado-excel-intermedio.pdf](./certificados/certificado-excel-intermedio.pdf) |
 
 ## 🛠️ Habilidades
 

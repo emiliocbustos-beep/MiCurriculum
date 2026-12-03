@@ -64,8 +64,8 @@ MiCurriculum/
 **Perito Comercial** con más de 20 años de experiencia en ventas, atención al público y administración
 en Catamarca, Argentina. Ocupé distintos roles —asesor y jefe de ventas, encargado de caja y del sector
 de crédito, encargado de avíos y logística, y actualmente gerente de sucursal—, lo que me dio una visión
-completa del negocio: desde el trato diario con el cliente hasta la coordinación de equipos, el control
-de stock y los trámites bancarios e impositivos.
+completa del negocio: desde el trato diario con el cliente hasta la coordinación de equipos, el manejo
+de dinero y caja, el control de stock y los trámites bancarios e impositivos.
 
 Me caracterizo por la responsabilidad, la honestidad y la orientación a resultados. Disfruto del trabajo
 en equipo, de fijar objetivos claros y de resolver problemas con criterio comercial. Sigo capacitándome
@@ -80,7 +80,7 @@ en Inteligencia Artificial Generativa para sumar herramientas nuevas a mi trabaj
 | May 2019 – May 2020 | Cabañas Catamarca | Jefe de ventas |
 | Jul 2012 – Jul 2018 | Garbarino | Ventas, atención al público y análisis de crédito |
 | Oct 2005 – Jun 2012 | Centro del Norte S. A. (Renault) | Asesor de ventas convencionales |
-| 2000 – 2005 | Tiendas Castellanas | Encargado de caja y sector de crédito · Control de stock y trámites bancarios |
+| 2000 – 2005 | Tiendas Castellanas | Encargado de caja y sector de crédito · Manejo de dinero y caja · Control de stock y trámites bancarios |
 
 ## 🎓 Formación
 
@@ -108,7 +108,7 @@ en Inteligencia Artificial Generativa para sumar herramientas nuevas a mi trabaj
 ## 🛠️ Habilidades
 
 - **Comercial:** ventas, negociación, atención al público, jefatura de ventas.
-- **Administración:** manejo de caja, control de stock, análisis de crédito, trámites bancarios.
+- **Administración:** manejo de dinero y caja, control de stock, análisis de crédito, trámites bancarios.
 - **Gestión:** liderazgo de equipos, planificación de metas y objetivos.
 - **Herramientas:** Excel intermedio, paquete Office, Internet, IA generativa (en formación).
 
